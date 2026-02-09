@@ -1,0 +1,20 @@
+[project]
+name = "langgraph-course"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "nravichandra83",email = "nellutla.ravichandra@gmail.com"}
+]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+langchain = "^1.2.9"
+langchain-openai = "^1.1.7"
+langchain-tavily = "^0.2.17"
+langgraph = "^1.0.8"
+python-dotenv = "^1.2.1"
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
